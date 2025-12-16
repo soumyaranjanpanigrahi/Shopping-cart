@@ -46,7 +46,7 @@ npm install### Run the development server
 
 npm startThen open your browser at:
 
-http://localhost:3000The page will reload automatically when you edit source files.
+http://localhost:3000 The page will reload automatically when you edit source files.
 
 ### Build for production
 
